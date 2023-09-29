@@ -42,7 +42,8 @@ access = {
     "discord": A reference to the discord module, basically what is returned by the statement "import discord",
     "log": The log() function which logs output,
     "modlog": The modlog() function which writes messages to the modlog,
-    "config": A reference to the config.py module, useful if you want to add your own config for the plugin.
+    "config": A reference to the config.py module, useful if you want to add your own config for the plugin,
+    "client": The client object of the bot.  More info is on the discord.py docs.
 }
 ```
 
