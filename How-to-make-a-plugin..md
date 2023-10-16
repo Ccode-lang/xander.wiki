@@ -5,7 +5,6 @@ When you run a Xander instance you may notice this line in your log:
 ```
 This is one of the most useful features of Xander at work.  You can load Python scripts with a certain format as plugins to add extra commands (and features) to the bot without modifying the `bot.py` file directly.
 
-> ⚠ All information after this point is wrong as of the API update.  Look at `xander_plugin.py` for the module definition and the included plugins for how to use them.  This will be fixed shortly.
 # Making your first plugin
 A basic plugin looks like the below:
 ```python
