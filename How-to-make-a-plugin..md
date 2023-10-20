@@ -29,3 +29,18 @@ def onexit():
     obj("Example plugin exit run.")
 ```
 
+# `xander_plugin` API  
+## config
+Config is a module that holds all Xander configurations.  It is written in Python for simplicity and compatibility with Python.  (Exact definitions in `config.py`)
+## def log(line)
+A function that prints `line` to the terminal with a timestamp and saves the message to `log.txt`.  It returns nothing.
+## async def modlog(string, message, delete=False)
+A function that can be used to create moderator logs in the `modlog` channel defined in `config.py`.  `string` is the message that is sent to the `modlog` channel but the bot.  `message` is the message variable of the moderated message.  (`message` is required because it is used to differentiate servers)  When `delete` is `True` the message referenced to by `message` is deleted after sending `string` the the modlog channel.
+## client
+`client` is the client object of the bot.  More information is in the discord.py documentation.
+## help_menu
+`help_menu` is the help menu dictionary.  It can be interacted with by plugins to add help entries for them.
+## def getother(name)
+Get the variable associated with a keyword from the `bot.py` file.
+## def help_menu_edit(feature_name, info)
+Add a help menu entry for the plugin under the name `feature_name` and with the information provided in `info`.
