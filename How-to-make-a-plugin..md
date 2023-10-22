@@ -40,7 +40,13 @@ A function that can be used to create moderator logs in the `modlog` channel def
 `client` is the client object of the bot.  More information is in the discord.py documentation.
 ## help_menu
 `help_menu` is the help menu dictionary.  It can be interacted with by plugins to add help entries for them.
+## voice_client
+The voice client object of the bot if it is connected to a voice channel.  Equals `None` if not connected to a channel.  Check discord.py documentation to see how a voice client object works.
 ## def getother(name)
 Get the variable associated with a keyword from the `bot.py` file.
 ## def help_menu_edit(feature_name, info)
 Add a help menu entry for the plugin under the name `feature_name` and with the information provided in `info`.
+## async def join_vc(channel)
+Join a voice channel passed in `channel`.  If connected already this method does nothing.
+## async def leave_vc()
+Leave the currently connected voice channel.  If not connected this method does nothing.
