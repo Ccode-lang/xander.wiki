@@ -47,6 +47,6 @@ Get the variable associated with a keyword from the `bot.py` file.
 ## def help_menu_edit(feature_name, info)
 Add a help menu entry for the plugin under the name `feature_name` and with the information provided in `info`.
 ## async def join_vc(channel)
-Join a voice channel passed in `channel`.  If connected already this method does nothing.
+Join a voice channel passed in `channel`.  If connected already this method does nothing.  (Does nothing on Guilded)
 ## async def leave_vc()
-Leave the currently connected voice channel.  If not connected this method does nothing.
+Leave the currently connected voice channel.  If not connected this method does nothing.  (Does nothing on Guilded)
