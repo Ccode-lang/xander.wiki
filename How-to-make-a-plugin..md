@@ -31,3 +31,6 @@ async def onmessage(message):
 def onexit():
     obj("Example plugin exit run.")
 ```
+
+# Examples
+Every plugin in the plugins folder of the project will give you a good idea of how to make a plugin. It is good to know the discord.py API as objects from it are accessed frequently in making a plugin.
